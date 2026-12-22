@@ -86,6 +86,8 @@ export function HomePage() {
               <img
                 src="/images/editorial/lagos-apartments-stitch.jpg"
                 alt="Multi-tenant residential apartment building in Lagos"
+                loading="lazy"
+                decoding="async"
                 className="w-full aspect-[4/3] object-cover"
               />
             </div>
@@ -130,6 +132,8 @@ export function HomePage() {
                 <img
                   src={meter.heroStudioImage}
                   alt={meter.name}
+                  loading="lazy"
+                  decoding="async"
                   className="absolute inset-0 w-full h-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-void via-void/25 to-transparent" />

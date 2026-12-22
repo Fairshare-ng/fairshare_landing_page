@@ -96,7 +96,9 @@ export function ProductsPage() {
                     </button>
                     <img
                       src={meter.cardImage}
-                      alt={meter.name}
+                      alt={`${meter.name} ${meter.categoryLabel} smart electricity sub-meter`}
+                      loading="lazy"
+                      decoding="async"
                       className="max-h-full max-w-full object-contain transition-transform duration-500 ease-terra group-hover:scale-105"
                     />
                   </div>

@@ -332,7 +332,9 @@ export function ProductDetailPage() {
               <div className="w-20 h-20 border border-line bg-void p-2 shrink-0">
                 <img
                   src={sibling.cardImage}
-                  alt={sibling.name}
+                  alt={`${sibling.name} ${sibling.categoryLabel} smart electricity sub-meter`}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain"
                 />
               </div>

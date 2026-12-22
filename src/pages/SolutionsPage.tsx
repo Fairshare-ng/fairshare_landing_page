@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { ArrowUpRight, Check } from 'lucide-react';
 import { SOLUTION_SEGMENTS, type SolutionSegment } from '../data/content';
 import { RailSection, SectionKicker } from '../components/BrandMark';
@@ -27,8 +27,10 @@ export function SolutionsPage() {
   const { segment } = useParams<{ segment?: string }>();
   const navigate = useNavigate();
 
-  const activeSegment: SolutionSegment =
-    SOLUTION_SEGMENTS.find((s) => s.id === segment) || SOLUTION_SEGMENTS[0];
+  const activeSegment = SOLUTION_SEGMENTS.find((s) => s.id === segment);
+  if (!activeSegment) {
+    return <Navigate to="/solutions/landlords" replace />;
+  }
   const img = SEGMENT_IMAGES[activeSegment.id];
 
   return (
@@ -38,7 +40,10 @@ export function SolutionsPage() {
         <div className="flex flex-col gap-5 max-w-4xl">
           <SectionKicker scan>SOLUTIONS</SectionKicker>
           <h1 className="t-display text-white">
-            Built for property owners and tenants.
+            {activeSegment.id === 'landlords' && 'Electricity management for landlords.'}
+            {activeSegment.id === 'tenants' && 'Electricity monitoring for tenants.'}
+            {activeSegment.id === 'installers' && 'Smart sub-meter installation for electrical installers.'}
+            {activeSegment.id === 'financing' && 'Flexible smart meter financing for tenants.'}
           </h1>
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pt-2" role="tablist" aria-label="Solutions">
             {SOLUTION_SEGMENTS.map((seg) => {
@@ -91,6 +96,8 @@ export function SolutionsPage() {
                 <img
                   src={img.src}
                   alt={img.alt}
+                  loading="lazy"
+                  decoding="async"
                   className={`w-full h-full ${
                     activeSegment.id === 'tenants' || activeSegment.id === 'financing'
                       ? 'object-contain p-8'

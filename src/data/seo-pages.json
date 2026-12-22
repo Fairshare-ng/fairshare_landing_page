@@ -1,0 +1,110 @@
+{
+  "siteUrl": "https://fairshare.ng",
+  "siteName": "Fairshare",
+  "defaultSocialImage": "/images/meters/4g/em114070-hero-studio.jpg",
+  "defaultSocialImageAlt": "FairShare EM114070 smart electricity sub-meter for Nigerian residential properties",
+  "pages": {
+    "/": {
+      "title": "Fairshare Nigeria | Smart Electricity Sub-Metering",
+      "description": "Fairshare makes shared electricity management simpler with smart sub-metering technology. Monitor individual electricity consumption, improve billing transparency and manage energy usage across residential properties in Nigeria.",
+      "breadcrumbs": []
+    },
+    "/products": {
+      "title": "Smart Electricity Sub-Meters in Nigeria | Fairshare",
+      "description": "Compare Fairshare's 4G LTE and WiFi smart electricity sub-meters for residential properties in Nigeria. Explore verified features and product datasheets.",
+      "breadcrumbs": [
+        { "name": "Products", "path": "/products" }
+      ]
+    },
+    "/products/em114070": {
+      "title": "EM114070 4G LTE Smart Sub-Meter | Fairshare Nigeria",
+      "description": "Explore Fairshare EM114070, a single-phase 4G LTE DIN-rail smart sub-meter for Nigerian residential properties, with remote telemetry and mobile top-ups.",
+      "socialImage": "/images/meters/4g/em114070-hero-studio.jpg",
+      "socialImageAlt": "FairShare EM114070 4G LTE smart electricity sub-meter",
+      "breadcrumbs": [
+        { "name": "Products", "path": "/products" },
+        { "name": "EM114070", "path": "/products/em114070" }
+      ],
+      "product": {
+        "name": "FairShare EM114070",
+        "model": "EM114070",
+        "description": "Single-phase three-module DIN-rail prepaid smart energy meter with built-in 100A latching relay and integrated 4G LTE Cat 4 IoT connectivity.",
+        "image": "/images/meters/4g/em114070-hero-studio.jpg",
+        "category": "4G LTE smart electricity sub-meter"
+      }
+    },
+    "/products/em114084-01": {
+      "title": "EM114084-01 WiFi Smart Sub-Meter | Fairshare Nigeria",
+      "description": "Explore Fairshare EM114084-01, a compact 36mm single-phase WiFi smart sub-meter with Modbus-TCP telemetry for connected residential properties.",
+      "socialImage": "/images/meters/wifi/em114084-hero-studio.jpg",
+      "socialImageAlt": "FairShare EM114084-01 WiFi smart electricity sub-meter",
+      "breadcrumbs": [
+        { "name": "Products", "path": "/products" },
+        { "name": "EM114084-01", "path": "/products/em114084-01" }
+      ],
+      "product": {
+        "name": "FairShare EM114084-01",
+        "model": "EM114084-01",
+        "description": "Ultra-compact 36mm-wide single-phase two-wire WiFi smart energy meter with a built-in 60A latching relay and Modbus-TCP telemetry.",
+        "image": "/images/meters/wifi/em114084-hero-studio.jpg",
+        "category": "WiFi smart electricity sub-meter"
+      }
+    },
+    "/solutions/landlords": {
+      "title": "Landlord Electricity Management in Nigeria | Fairshare",
+      "description": "Monitor apartment electricity consumption and shared electricity billing from one building view. Fairshare helps Nigerian landlords improve transparency.",
+      "breadcrumbs": [
+        { "name": "Landlords", "path": "/solutions/landlords" }
+      ]
+    },
+    "/solutions/tenants": {
+      "title": "Tenant Electricity Monitoring in Nigeria | Fairshare",
+      "description": "Track electricity consumption, check balances and top up remotely with Fairshare smart sub-metering for tenants in Nigerian residential properties.",
+      "breadcrumbs": [
+        { "name": "Tenants", "path": "/solutions/tenants" }
+      ]
+    },
+    "/solutions/installers": {
+      "title": "Smart Sub-Meter Installation for Properties | Fairshare",
+      "description": "Learn how electrical installers can survey, fit and commission Fairshare smart sub-meters for shared residential buildings in Nigeria.",
+      "breadcrumbs": [
+        { "name": "Installers", "path": "/solutions/installers" }
+      ]
+    },
+    "/solutions/financing": {
+      "title": "Smart Meter Financing for Tenants in Nigeria | Fairshare",
+      "description": "Explore flexible ways to pay for a Fairshare smart sub-meter, including upfront purchase or gradual repayment through electricity top-ups.",
+      "breadcrumbs": [
+        { "name": "Meter financing", "path": "/solutions/financing" }
+      ]
+    },
+    "/how-it-works": {
+      "title": "How Smart Electricity Sub-Metering Works | Fairshare",
+      "description": "See how Fairshare smart electricity sub-metering works, from property survey and meter installation to tenant onboarding and mobile top-ups.",
+      "breadcrumbs": [
+        { "name": "How it works", "path": "/how-it-works" }
+      ]
+    },
+    "/about": {
+      "title": "About Fairshare | Electricity Sub-Metering in Nigeria",
+      "description": "Learn how Fairshare uses smart apartment sub-metering, transparent mobile top-ups and direct payouts to improve shared electricity management in Nigeria.",
+      "breadcrumbs": [
+        { "name": "About Fairshare", "path": "/about" }
+      ]
+    },
+    "/faq": {
+      "title": "Smart Electricity Meter FAQs | Fairshare Nigeria",
+      "description": "Find answers about Fairshare smart sub-meters, tenant electricity monitoring, payments, installation, financing and shared-area billing.",
+      "breadcrumbs": [
+        { "name": "FAQs", "path": "/faq" }
+      ]
+    },
+    "/contact": {
+      "title": "Contact Fairshare | Smart Sub-Metering in Nigeria",
+      "description": "Contact Fairshare to discuss smart electricity sub-metering, book a residential property site survey or ask about installation in Nigeria.",
+      "breadcrumbs": [
+        { "name": "Contact", "path": "/contact" }
+      ]
+    }
+  }
+}

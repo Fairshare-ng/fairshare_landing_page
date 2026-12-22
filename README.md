@@ -1,6 +1,6 @@
 # FairShare Landing Page
 
-Marketing, hardware showcase, and interactive mobile/telemetry simulation website for **FairShare** (`www.fairshare.ng`).
+Marketing, hardware showcase, and interactive mobile/telemetry simulation website for **FairShare** (`https://fairshare.ng`).
 
 ## Features
 
@@ -11,7 +11,7 @@ Marketing, hardware showcase, and interactive mobile/telemetry simulation websit
 - **Complete Multi-Page Structure**:
   - `/` — Homepage (Hero, Problem/Why FairShare, Hardware Chapters, Live Mobile Simulator, Stakeholder Solutions, Downstream Topology)
   - `/products`, `/products/em114070`, `/products/em114084-01` — Filterable catalogue, comparison matrix, expandable PDF drawers, full technical parameters
-  - `/solutions` (`landlords`, `tenants`, `installers`, `financing`)
+  - `/solutions/landlords`, `/solutions/tenants`, `/solutions/installers`, `/solutions/financing` — `/solutions` redirects to the landlord page
   - `/how-it-works` — Downstream topology, office pre-provisioning vs. field QR commissioning, BR-2 recharge deduction order
   - `/about` — Mission, principles, and governance safeguards
   - `/faq` — Searchable 6-category knowledge base
@@ -33,3 +33,5 @@ Default dev server runs at `http://localhost:5175`.
 Set-Location .\landing-page
 npm run build
 ```
+
+The production build generates route-specific SEO metadata and static HTML entry points for the canonical pages, plus the sitemap, in `dist/`. Deploy the complete `dist/` directory so direct visits to nested routes resolve correctly.

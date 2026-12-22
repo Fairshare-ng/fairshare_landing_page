@@ -9,16 +9,18 @@ import { HowItWorksPage } from './pages/HowItWorksPage';
 import { AboutPage } from './pages/AboutPage';
 import { FaqPage } from './pages/FaqPage';
 import { ContactPage } from './pages/ContactPage';
+import { Seo } from './components/Seo';
 
 export function App() {
   return (
     <BrowserRouter>
+      <Seo />
       <Layout>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/products/:slug" element={<ProductDetailPage />} />
-          <Route path="/solutions" element={<SolutionsPage />} />
+          <Route path="/solutions" element={<Navigate to="/solutions/landlords" replace />} />
           <Route path="/solutions/:segment" element={<SolutionsPage />} />
           <Route path="/how-it-works" element={<HowItWorksPage />} />
           <Route path="/about" element={<AboutPage />} />

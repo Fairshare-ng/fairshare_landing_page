@@ -97,7 +97,8 @@ export function InteractiveMeterStage({
         >
           <img
             src={currentAngle.src}
-            alt={`${meter.name} — ${currentAngle.label}`}
+            alt={`${meter.name} ${currentAngle.label} view of a smart electricity sub-meter`}
+            decoding="async"
             className="max-w-full max-h-full object-contain drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)]"
             draggable={false}
           />
@@ -175,7 +176,9 @@ export function InteractiveMeterStage({
               >
                 <img
                   src={a.src}
-                  alt={a.label}
+                  alt={`${meter.name} ${a.label} view of a smart electricity sub-meter`}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain"
                 />
               </div>

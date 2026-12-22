@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 5175 --host",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/generate-seo-pages.mjs",
     "preview": "vite preview --port 4175"
   },
   "dependencies": {

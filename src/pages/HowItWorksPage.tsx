@@ -35,6 +35,8 @@ export function HowItWorksPage() {
               <img
                 src="/images/editorial/fairshare-din-panel-4g.jpg"
                 alt="Four FairShare EM114070 4G LTE smart sub-meters lined up on a distribution rail"
+                loading="lazy"
+                decoding="async"
                 className="w-full aspect-[4/3] object-cover"
               />
             </div>

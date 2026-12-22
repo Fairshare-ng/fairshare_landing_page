@@ -209,6 +209,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
             src="/images/editorial/din-rail-distribution-macro.jpg"
             alt=""
             aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="absolute inset-0 w-full h-full object-cover opacity-45 pointer-events-none"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-void via-void/85 to-void/35 pointer-events-none" />

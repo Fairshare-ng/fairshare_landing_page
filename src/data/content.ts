@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
   name: 'FairShare',
   legalName: 'FairShare Energy Technology',
-  domain: 'www.fairshare.ng',
+  domain: 'fairshare.ng',
   email: 'fairshareng@gmail.com',
   phoneDisplay: '+234 907 529 3257',
   phoneHref: 'tel:+2349075293257',
