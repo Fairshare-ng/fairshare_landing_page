@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Box, Check, Download } from 'lucide-react';
-import { METER_PRODUCTS, type MeterProduct } from '../data/products';
+import { formatMeterPrice, METER_PRODUCTS, type MeterProduct } from '../data/products';
 import { JunctionNodes, RailSection, SectionKicker } from '../components/BrandMark';
 import { HardwareViewerModal } from '../components/HardwareViewerModal';
 import { DatasheetModal } from '../components/DatasheetModal';
@@ -159,6 +159,9 @@ export function HomePage() {
                   <SectionKicker>{kicker}</SectionKicker>
                   <p className="text-[15px] md:text-lg text-heading/85 leading-relaxed">
                     {blurb}
+                  </p>
+                  <p className="font-mono text-base font-semibold text-signal">
+                    Meter price: {formatMeterPrice(meter.priceNaira)}
                   </p>
                 </div>
 

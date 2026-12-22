@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Box, ChevronDown, Download, Eye, FileText } from 'lucide-react';
-import { METER_PRODUCTS, type MeterProduct } from '../data/products';
+import { formatMeterPrice, METER_PRODUCTS, type MeterProduct } from '../data/products';
 import { RailSection, SectionKicker } from '../components/BrandMark';
 import { DatasheetModal } from '../components/DatasheetModal';
 import { HardwareViewerModal } from '../components/HardwareViewerModal';
@@ -110,6 +110,9 @@ export function ProductsPage() {
                       </h2>
                       <p className="text-sm md:text-base text-muted leading-relaxed">
                         {CARD_SUMMARIES[meter.slug]}
+                      </p>
+                      <p className="font-mono text-lg font-semibold text-signal">
+                        Meter price: {formatMeterPrice(meter.priceNaira)}
                       </p>
                     </div>
 

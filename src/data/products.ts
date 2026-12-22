@@ -34,6 +34,7 @@ export interface MeterProduct {
   slug: 'em114070' | 'em114084-01';
   model: string;
   name: string;
+  priceNaira: number;
   shortTitle: string;
   kicker: string;
   category: '4g-lte' | 'wifi';
@@ -68,6 +69,7 @@ export const METER_PRODUCTS: MeterProduct[] = [
     slug: 'em114070',
     model: 'EM114070',
     name: 'FairShare EM114070',
+    priceNaira: 70000,
     shortTitle: 'EM114070 · 4G LTE',
     kicker: 'SINGLE-PHASE 4G LTE SMART SUB-METER',
     category: '4g-lte',
@@ -259,6 +261,7 @@ export const METER_PRODUCTS: MeterProduct[] = [
     slug: 'em114084-01',
     model: 'EM114084-01',
     name: 'FairShare EM114084-01',
+    priceNaira: 33000,
     shortTitle: 'EM114084-01 · WiFi',
     kicker: 'SINGLE-PHASE WIFI SMART SUB-METER',
     category: 'wifi',
@@ -449,4 +452,8 @@ export const METER_PRODUCTS: MeterProduct[] = [
 
 export function getMeterBySlug(slug: string | undefined): MeterProduct | undefined {
   return METER_PRODUCTS.find((m) => m.slug === slug);
+}
+
+export function formatMeterPrice(priceNaira: number): string {
+  return `₦${priceNaira.toLocaleString('en-NG', { maximumFractionDigits: 0 })}`;
 }

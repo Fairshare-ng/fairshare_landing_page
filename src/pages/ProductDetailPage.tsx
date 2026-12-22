@@ -10,7 +10,7 @@ import {
   ShieldCheck,
   Zap,
 } from 'lucide-react';
-import { getMeterBySlug, METER_PRODUCTS } from '../data/products';
+import { formatMeterPrice, getMeterBySlug, METER_PRODUCTS } from '../data/products';
 import { RailSection, SectionKicker } from '../components/BrandMark';
 import { InteractiveMeterStage } from '../components/HardwareViewerModal';
 import { DatasheetModal } from '../components/DatasheetModal';
@@ -82,6 +82,9 @@ export function ProductDetailPage() {
               <h1 className="t-h2 text-white">
                 FairShare <span className="whitespace-nowrap">{meter.model}</span>
               </h1>
+              <p className="font-mono text-xl font-semibold text-signal">
+                Meter price: {formatMeterPrice(meter.priceNaira)}
+              </p>
               <p className="text-base text-heading/85 leading-relaxed">{meter.description}</p>
               <p className="text-sm text-muted leading-relaxed">{meter.secondaryDescription}</p>
             </div>
@@ -342,6 +345,9 @@ export function ProductDetailPage() {
                 <span className="t-meta text-muted block">ALTERNATIVE HARDWARE MODEL</span>
                 <h3 className="text-xl font-medium text-heading mt-1">{sibling.name}</h3>
                 <p className="text-sm text-muted mt-0.5 max-w-xl">{sibling.tagline}</p>
+                <p className="font-mono text-sm font-semibold text-signal mt-2">
+                  Meter price: {formatMeterPrice(sibling.priceNaira)}
+                </p>
               </div>
             </div>
             <Link to={`/products/${sibling.slug}`} className="btn-terra-ghost shrink-0">
