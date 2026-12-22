@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Production build outputs
+dist/
+dist-ssr/
+.vite/
+.vercel/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Raw unedited vendor assets (processed assets live in public/)
+/4G_meter_images/
+/wifi_meter_images/
+/fairshare_single_phase_4g_meter.pdf
+/fairshare_single_phase_wifi_meter.pdf
