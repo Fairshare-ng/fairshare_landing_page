@@ -261,7 +261,7 @@ export const METER_PRODUCTS: MeterProduct[] = [
     slug: 'em114084-01',
     model: 'EM114084-01',
     name: 'FairShare EM114084-01',
-    priceNaira: 33000,
+    priceNaira: 35000,
     shortTitle: 'EM114084-01 · WiFi',
     kicker: 'SINGLE-PHASE WIFI SMART SUB-METER',
     category: 'wifi',
